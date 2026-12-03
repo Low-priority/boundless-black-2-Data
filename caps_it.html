@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boundless Black 2: Level Cap (IT)</title>
+<meta name="theme-color" content="#5aa9ff">
+<style>
+:root{color-scheme:dark;
+ --bg:#15171c;--card:#1f232b;--ink:#e6e8ec;--muted:#9aa3b2;--line:#2e3440;--head:#262b35;--head-ink:#f2f4f7;
+ --bar:#15171c;--soft:#262b34;--accent:#5aa9ff;--fill:#2b6cd4;--rare:#45361a;--rare-ink:#f0d49a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);padding:20px 16px 48px;font:16px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.topbar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:-20px -16px 18px;padding:12px 16px;background:var(--bar);border-bottom:1px solid var(--line)}
+.brand{margin-right:auto;display:flex;flex-direction:column;gap:2px}
+.brand .hack{font-weight:800;font-size:18px;color:var(--ink)}
+.brand .cred{font-size:12px;color:var(--muted)}
+.brand .cred a{color:var(--accent);text-decoration:none;font-weight:700}
+.brand .cred a:hover{text-decoration:underline}
+.tabs{display:flex;gap:4px;background:var(--card);border:1px solid var(--line);padding:4px;border-radius:12px;flex-wrap:wrap}
+.tabs a{text-decoration:none;padding:6px 11px;border-radius:9px;font-weight:700;font-size:13px;color:var(--ink);opacity:.8;white-space:nowrap}
+.tabs a:hover{opacity:1}
+.tabs a[aria-current="page"]{background:var(--fill);color:#fff;opacity:1}
+.langsw{display:flex;gap:3px;background:var(--card);border:1px solid var(--line);padding:4px;border-radius:12px}
+.langsw a{text-decoration:none;padding:6px 11px;border-radius:8px;font-weight:800;font-size:13px;color:var(--ink);opacity:.75}
+.langsw a:hover{opacity:1}
+.langsw a[aria-current="page"]{background:var(--fill);color:#fff;opacity:1}
+main{max-width:780px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card h2{margin:0;padding:14px 18px;background:var(--head);color:var(--head-ink);font-size:20px;font-weight:800}
+.clist{list-style:none;margin:0;padding:0}
+.clist li{display:flex;align-items:center;gap:14px;padding:12px 18px;border-top:1px solid var(--line)}
+.clist li:first-child{border-top:0}
+.stage{min-width:120px;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.lvpill{font-size:15px;font-weight:800;padding:4px 14px;border-radius:999px;background:var(--rare);color:var(--rare-ink);min-width:84px;text-align:center}
+.lvpill.nocap{background:#1b3864;color:#9ecaff}
+.until{color:var(--ink);font-size:14.5px;font-weight:600;flex:1}
+.go{text-decoration:none;font-size:12px;font-weight:800;color:var(--accent);padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--bg)}
+.go:hover{background:var(--fill);color:#fff;border-color:var(--fill)}
+</style></head><body>
+<header class="topbar"><div class="brand"><span class="hack">Boundless Black 2 · Level Cap</span><span class="cred">Estratto direttamente da Boundless Black 2 v1.0.8 · <a href="https://magickappy.github.io/boundless-black-2/docs/" target="_blank" rel="noopener">Prendendo ispirazione e adattando dalla guida di magickappy</a></span></div>
+<nav class="tabs"><a href="it.html">Pokédex</a><a href="locations_it.html">Luoghi</a><a href="wild_it.html">Selvatici</a><a href="tutors_it.html">Tutor & MT/MN</a><a href="trainers_it.html">Allenatori</a><a href="items_it.html">Strumenti Chiave</a><a href="venues_it.html">Arene & Tornei</a><a href="caps_it.html" aria-current="page">Level Cap</a></nav>
+<nav class="langsw" aria-label="Language"><a href="caps.html">EN</a><a href="caps_it.html" aria-current="page">IT</a></nav></header>
+<main>
+<section class="card"><h2>Level Cap della Storia</h2><ul class="clist" id="clist"></ul></section>
+</main>
+<script>
+{
+const TR='trainers_it.html',ROWS=[["Inizio","Lv 15","finché non batti Komor (Palestra di Alisopoli)","g1",0],["1 Medaglia","Lv 21","finché non batti Velia (Palestra di Zondopoli)","g2",0],["2 Medaglie","Lv 28","finché non batti Artemisio (Palestra di Austropoli)","g3",0],["3 Medaglie","Lv 34","finché non batti Camelia (Palestra di Sciroccopoli)","g4",0],["4 Medaglie","Lv 38","finché non batti Rafan (Palestra di Libecciopoli)","g5",0],["5 Medaglie","Lv 45","finché non batti Anemone (Palestra di Ponentopoli)","g6",0],["6 Medaglie","Lv 53","finché non batti Aristide (Palestra di Boreduopoli)","g7",0],["7 Medaglie","Lv 58","finché non batti Ciprian (Palestra di Grecalopoli)","g8",0],["8 Medaglie","Lv 74","finché non batti la Campionessa Iris (Lega Pokémon)","league",0],["Post-Lega","Nessun cap","dopo aver battuto la Lega di Unima","",1]];
+document.getElementById('clist').innerHTML=ROWS.map(([st,lv,un,ch,nc])=>`<li><span class="stage">${st}</span><span class="lvpill${nc?' nocap':''}">${lv}</span><span class="until">${un}</span>${ch?`<a class="go" href="${TR}" onclick="try{localStorage.setItem('bb2_tr_state',JSON.stringify({ph:'pre',ch:'${ch}',st:'0',md:'normal'}))}catch(e){}">Allenatori →</a>`:''}</li>`).join('');
+}
+</script>
+</body></html>
