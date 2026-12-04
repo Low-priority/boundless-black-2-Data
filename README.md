@@ -1,2 +1,2 @@
-# boundless-black-2-dex
-An optimzied version for the Pokedex of Boundless black
+﻿# Boundless Black 2 v1.0.9 Output
+Cartella predisposta per il test della futura patch v1.0.9.
